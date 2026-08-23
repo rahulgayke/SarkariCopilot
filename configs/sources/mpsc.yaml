@@ -1,0 +1,19 @@
+key: mpsc
+name: Maharashtra Public Service Commission
+scope: state
+state: Maharashtra
+base_url: https://mpsc.gov.in/
+enabled: false
+legal_review:
+  status: pending
+  robots_url: https://mpsc.gov.in/robots.txt
+  reviewed_at: null
+  notes: "JavaScript-driven portal. Do not enable until robots/terms and public listing endpoints are manually reviewed."
+scrape:
+  listing_url: null
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  listing_selector: null
+  item_selector: null
+  pdf_link_selector: null
+  pagination_selector: null

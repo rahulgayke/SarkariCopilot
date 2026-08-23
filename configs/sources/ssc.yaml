@@ -1,0 +1,19 @@
+key: ssc
+name: Staff Selection Commission
+scope: central
+state: null
+base_url: https://ssc.gov.in/
+enabled: false
+legal_review:
+  status: pending
+  robots_url: https://ssc.gov.in/robots.txt
+  reviewed_at: null
+  notes: "Use the current ssc.gov.in domain. Review APIs/site terms and rate limits before connector implementation."
+scrape:
+  listing_url: https://ssc.gov.in/
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  listing_selector: null
+  item_selector: null
+  pdf_link_selector: null
+  pagination_selector: null

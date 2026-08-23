@@ -1,0 +1,21 @@
+# requirements generated from backend/pyproject.toml
+# Python version: >=3.12
+alembic>=1.14
+asyncpg>=0.30
+email-validator>=2.2
+fastapi>=0.115
+httpx>=0.28
+langchain>=1.0
+langchain-ollama>=0.3
+langgraph>=1.1.5
+pydantic-settings>=2.7
+pwdlib[argon2]>=0.2
+pyjwt>=2.10
+python-multipart>=0.0.20
+pyyaml>=6.0
+qdrant-client>=1.15
+redis>=6.0
+sqlalchemy[asyncio]>=2.0.36
+uvicorn[standard]>=0.34
+
+# more dependencies for development

@@ -1,0 +1,19 @@
+key: upsc
+name: Union Public Service Commission
+scope: central
+state: null
+base_url: https://www.upsc.gov.in/
+enabled: false
+legal_review:
+  status: pending
+  robots_url: https://www.upsc.gov.in/robots.txt
+  reviewed_at: null
+  notes: "Official recruitment advertisements are public; complete policy review before enabling automated requests."
+scrape:
+  listing_url: https://www.upsc.gov.in/recruitment/advertisements
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  listing_selector: null
+  item_selector: null
+  pdf_link_selector: null
+  pagination_selector: null

@@ -1,0 +1,19 @@
+key: ncs
+name: National Career Service
+scope: central
+state: null
+base_url: https://ncs.gov.in/
+enabled: false
+legal_review:
+  status: pending
+  robots_url: https://ncs.gov.in/robots.txt
+  reviewed_at: null
+  notes: "Only public government-job listings may be considered. Never scrape authenticated candidate/employer data."
+scrape:
+  listing_url: https://ncs.gov.in/
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  listing_selector: null
+  item_selector: null
+  pdf_link_selector: null
+  pagination_selector: null
