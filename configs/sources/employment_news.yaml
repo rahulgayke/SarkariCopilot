@@ -1,0 +1,19 @@
+key: employment_news
+name: Employment News
+scope: central
+state: null
+base_url: https://employmentnews.gov.in/
+enabled: false
+legal_review:
+  status: pending
+  robots_url: https://employmentnews.gov.in/robots.txt
+  reviewed_at: null
+  notes: "Review terms and identify stable public listing/PDF endpoints before enabling."
+scrape:
+  listing_url: https://employmentnews.gov.in/
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  listing_selector: null
+  item_selector: null
+  pdf_link_selector: null
+  pagination_selector: null

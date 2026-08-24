@@ -1,0 +1,34 @@
+key: mpsc
+name: Maharashtra Public Service Commission
+scope: state
+state: Maharashtra
+base_url: https://mpsc.gov.in/
+enabled: false
+allowed_hosts:
+  - mpsc.gov.in
+respect_robots_txt: true
+robots_fail_closed: true
+legal_review:
+  status: pending
+  robots_url: https://mpsc.gov.in/robots.txt
+  reviewed_at: null
+  notes: >-
+    The public advertisement catalogue is JavaScript-driven. Milestone 3 will inspect its
+    network/API behavior and implement a custom adapter if a stable public endpoint exists.
+scrape:
+  connector: generic_html
+  listing_url: https://mpsc.gov.in/adv_notification/8
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  request_timeout_seconds: 30.0
+  max_retries: 3
+  max_pages: 1
+  max_items_per_run: 100
+  max_download_bytes: 50000000
+  listing_selector: null
+  item_selector: null
+  title_selector: null
+  detail_link_selector: null
+  document_link_selector: null
+  external_id_regex: null
+  pagination_selector: null

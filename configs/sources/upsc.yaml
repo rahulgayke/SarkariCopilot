@@ -1,0 +1,37 @@
+key: upsc
+name: Union Public Service Commission
+scope: central
+state: null
+base_url: https://www.upsc.gov.in/
+enabled: false
+allowed_hosts:
+  - www.upsc.gov.in
+  - upsc.gov.in
+respect_robots_txt: true
+robots_fail_closed: true
+legal_review:
+  status: pending
+  robots_url: https://www.upsc.gov.in/robots.txt
+  reviewed_at: null
+  notes: >-
+    Current recruitment page and website policy were verified in August 2026. UPSC states
+    that direct linking is allowed; its copyright policy asks for permission for reproduction.
+    Keep disabled until the maintainer completes and records the robots/terms review for the
+    intended archival use. Runtime robots enforcement remains enabled even after approval.
+scrape:
+  connector: upsc_recruitment
+  listing_url: https://www.upsc.gov.in/recruitment/recruitment-advertisement
+  request_delay_seconds: 3.0
+  max_concurrency: 1
+  request_timeout_seconds: 30.0
+  max_retries: 3
+  max_pages: 1
+  max_items_per_run: 100
+  max_download_bytes: 50000000
+  listing_selector: null
+  item_selector: null
+  title_selector: null
+  detail_link_selector: null
+  document_link_selector: null
+  external_id_regex: null
+  pagination_selector: null
