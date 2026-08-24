@@ -6,7 +6,7 @@ from app.core.config import settings
 
 app = FastAPI(
     title=settings.app_name,
-    version="0.1.0",
+    version="0.2.0",
     description="Agentic government jobs aggregator and eligibility copilot.",
 )
 
@@ -26,5 +26,5 @@ async def root() -> dict[str, str]:
     return {
         "name": settings.app_name,
         "docs": "/docs",
-        "milestone": "1-foundation",
+        "milestone": "2-ingestion",
     }

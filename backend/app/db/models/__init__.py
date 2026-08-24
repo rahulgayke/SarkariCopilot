@@ -1,5 +1,6 @@
 from app.db.models.audit import ExtractionEvalSet, NotificationSent
 from app.db.models.candidate import CandidateProfile
+from app.db.models.ingestion import IngestionItem, IngestionRun, RawArtifact
 from app.db.models.posting import Posting
 from app.db.models.source import Source
 from app.db.models.user import User
@@ -13,4 +14,7 @@ __all__ = [
     "Watchlist",
     "NotificationSent",
     "ExtractionEvalSet",
+    "IngestionRun",
+    "RawArtifact",
+    "IngestionItem",
 ]

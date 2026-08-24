@@ -1,5 +1,16 @@
 from app.db.base_class import Base
-from app.db.models import CandidateProfile, ExtractionEvalSet, NotificationSent, Posting, Source, User, Watchlist
+from app.db.models import (
+    CandidateProfile,
+    ExtractionEvalSet,
+    IngestionItem,
+    IngestionRun,
+    NotificationSent,
+    Posting,
+    RawArtifact,
+    Source,
+    User,
+    Watchlist,
+)
 
 __all__ = [
     "Base",
@@ -10,4 +21,7 @@ __all__ = [
     "Watchlist",
     "NotificationSent",
     "ExtractionEvalSet",
+    "IngestionRun",
+    "RawArtifact",
+    "IngestionItem",
 ]

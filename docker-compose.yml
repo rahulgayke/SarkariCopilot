@@ -56,6 +56,7 @@ services:
     volumes:
       - ./backend:/workspace/backend
       - ./configs:/workspace/configs:ro
+      - ./data:/workspace/data
     depends_on:
       postgres:
         condition: service_healthy

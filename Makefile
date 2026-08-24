@@ -1,4 +1,4 @@
-.PHONY: setup up down migrate seed test lint format tree
+.PHONY: setup up down migrate seed test lint format tree ingest-list ingest
 
 setup:
 	cp -n .env.example .env || true
@@ -23,6 +23,14 @@ lint:
 
 format:
 	docker compose exec api ruff format .
+
+ingest-list:
+	docker compose exec api python -m app.ingestion.cli list
+
+# Example: make ingest SOURCE=upsc LIMIT=10
+# The command intentionally fails unless the source YAML is enabled and legal review is approved.
+ingest:
+	docker compose exec api python -m app.ingestion.cli run --source $(SOURCE) $(if $(LIMIT),--limit $(LIMIT),)
 
 down:
 	docker compose down

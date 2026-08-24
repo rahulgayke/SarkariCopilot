@@ -21,7 +21,9 @@ class Source(Base):
     legal_review_status: Mapped[str] = mapped_column(String(32), default="pending", nullable=False)
     scrape_config: Mapped[dict] = mapped_column(JSONB, default=dict, nullable=False)
     last_scraped_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
-    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
     updated_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False
     )

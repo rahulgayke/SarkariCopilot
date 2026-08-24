@@ -24,6 +24,8 @@ class Settings(BaseSettings):
     embedding_model: str = "BAAI/bge-small-en-v1.5"
 
     source_config_dir: Path = Path("../configs/sources")
+    raw_storage_dir: Path = Path("../data/raw")
+    scraper_user_agent: str = "SarkariCopilot/0.2 (+mailto:you@example.com)"
     cors_origins: list[str] = ["http://localhost:3000", "http://localhost:8501"]
 
     model_config = SettingsConfigDict(
